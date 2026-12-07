@@ -2,7 +2,7 @@
   "name": "fillmore",
   "package": "fillmore",
   "version": "1.0.0",
-  "title": "مكتبة fillmore — مكتبة fillmore للغة APL للغة APL",
+  "title": "مكتبة fillmore للغة APL",
   "description": "مكتبة fillmore للغة APL. كلمات عربية للغة APL تلف حزمة fillmore.",
   "entry": "fillmore_funcs.py",
   "license": "PSF-2.0",
