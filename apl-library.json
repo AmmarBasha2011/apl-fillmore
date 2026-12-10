@@ -1,20 +1,20 @@
 {
-  "name": "fillmore",
-  "package": "fillmore",
-  "version": "1.0.0",
-  "title": "مكتبة fillmore للغة APL",
-  "description": "مكتبة fillmore للغة APL. كلمات عربية للغة APL تلف حزمة fillmore.",
-  "entry": "fillmore_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fillmore"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fillmore"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fillmore"
+ "name": "fillmore",
+ "package": "fillmore",
+ "version": "1.0.0",
+ "title": "مكتبة fillmore للغة APL",
+ "description": "تنقية أحداث Sentry من البيانات الحسّاسة بأسماء عربية: ملفات تعريف الارتباط ومعاملات الروابط.",
+ "entry": "fillmore_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fillmore"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fillmore"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fillmore"
 }
